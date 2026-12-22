@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<CommunityApplications>
+  <Profile>Unraid templates for the open-source apps of KafLabs.
+
+PDF Anvil: PDF tools that run in your browser. Your files never leave your device.
+
+For help with an app, open an issue in the GitHub repository of that app: https://github.com/Ahmad-Alkaf/pdf-anvil/issues</Profile>
+  <Icon>https://raw.githubusercontent.com/Ahmad-Alkaf/unraid-templates/main/icons/kaflabs.png</Icon>
+  <WebPage>https://kaflabs.com</WebPage>
+</CommunityApplications>

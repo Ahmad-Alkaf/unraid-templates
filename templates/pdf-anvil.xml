@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>PDF-Anvil</Name>
+  <Repository>ghcr.io/ahmad-alkaf/pdf-anvil:latest</Repository>
+  <Registry>https://github.com/Ahmad-Alkaf/pdf-anvil/pkgs/container/pdf-anvil</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/Ahmad-Alkaf/pdf-anvil/issues</Support>
+  <Project>https://github.com/Ahmad-Alkaf/pdf-anvil</Project>
+  <Overview>PDF tools that run in your browser. Your files never leave your device.&#13;
+&#13;
+Merge, split, compress, edit, sign, protect, and convert PDFs with no upload, no account, and no watermark. The tools are Merge PDF, Split PDF, Organize PDF, Rotate PDF, Compress PDF, Edit PDF, Sign PDF, Protect PDF, Unlock PDF, Image to PDF, Scan to PDF, PDF to Image, and PDF Viewer. The interface is available in 11 languages.&#13;
+&#13;
+Each tool runs in your browser with pdf-lib, pdf.js, and qpdf compiled to WebAssembly. The container serves static files with nginx. It has no processing server and needs no volume or environment variable. The image has no analytics script.</Overview>
+  <Category>Productivity: Tools:Utilities</Category>
+  <WebUI>http://[IP]:[PORT:80]/</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/Ahmad-Alkaf/unraid-templates/main/templates/pdf-anvil.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/Ahmad-Alkaf/unraid-templates/main/icons/pdf-anvil.png</Icon>
+  <ReadMe>https://github.com/Ahmad-Alkaf/pdf-anvil#self-host</ReadMe>
+  <ExtraSearchTerms>pdf merge split organize rotate compress edit sign protect unlock convert scan viewer</ExtraSearchTerms>
+  <Screenshot>https://raw.githubusercontent.com/Ahmad-Alkaf/pdf-anvil/master/docs/screenshots/home.jpg</Screenshot>
+  <License>AGPL-3.0-only</License>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <Requires/>
+  <Config Name="Web UI port" Target="80" Default="8074" Mode="tcp" Description="Host port for the web interface. The container listens on port 80." Type="Port" Display="always" Required="true" Mask="false">8074</Config>
+</Container>
